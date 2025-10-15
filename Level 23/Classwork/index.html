@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="username">Name:</label>
+        <input type="text" id="username" name="username" required pattern="[A-Za-z]{3,}">
+        <label type="lastname">Last Name:</label>
+        <input type="text" id="lastname" name="lastname" required pattern="[A-Za-z]{3,}">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <label for="countries">Choose a country:</label>
+        <select name="country" id="countries">
+            <option value="Georgia">Georgia</option>
+            <option value="Spain">Spain</option>
+            <option value="Italy">Italy</option>
+        </select>
+    </form>
+    <button type="submit">Submit</button>
+</body>
+</html>

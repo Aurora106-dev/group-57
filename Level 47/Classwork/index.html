@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Flex-direction examples</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;padding:20px;margin:0}
+.examples{display:flex;gap:20px;flex-wrap:wrap}
+
+.card{width:260px;height:260px;border:6px solid #2f4f51;box-sizing:border-box;padding:12px;background:#fff;display:flex;flex-direction:column}
+.caption{font-weight:700;margin-bottom:8px}
+
+.stage{flex:1;display:flex;align-items:flex-start;justify-content:flex-start;gap:18px;padding:8px;background:#fafafa;box-sizing:border-box}
+
+.item{width:40px;height:40px;background:#f25e57;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;border-radius:2px}
+
+.row{flex-direction:row}
+.column{flex-direction:column}
+.row-rev{flex-direction:row-reverse}
+.col-rev{flex-direction:column-reverse}
+</style>
+</head>
+<body>
+
+<div class="examples">
+	<div class="card">
+		<div class="caption">row</div>
+		<div class="stage row">
+			<div class="item">1</div>
+			<div class="item">2</div>
+			<div class="item">3</div>
+		</div>
+	</div>
+	<div class="card">
+		<div class="caption">column</div>
+		<div class="stage column">
+			<div class="item">1</div>
+			<div class="item">2</div>
+			<div class="item">3</div>
+		</div>
+	</div>	
+	<div class="card">
+		<div class="caption">row-reverse</div>
+		<div class="stage row-rev">
+			<div class="item">1</div>
+			<div class="item">2</div>
+			<div class="item">3</div>
+		</div>
+	</div>	
+	<div class="card">
+		<div class="caption">column-reverse</div>
+		<div class="stage col-rev">
+			<div class="item">1</div>
+			<div class="item">2</div>
+			<div class="item">3</div>
+		</div>
+	</div>
+</div>
+
+</body>
+</html>

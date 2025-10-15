@@ -1,0 +1,1 @@
+# aq group worki iyo da davalebebi ar aris

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOA Video Player</title>
+</head>
+<body>
+    <h1>GOA Awesome Video</h1>
+    <div style="display: flex; align-items: center;">
+        <video width="640" height="360" autoplay muted loop controls>
+            <source src="goa_video.mp4" type="video/mp4">
+            <source src="goa_video.webm" type="video/webm">
+            <source src="goa_video.ogg" type="video/ogg">
+            Your browser does not support the video tag.
+        </video>
+        <audio autoplay loop style="display: none;">
+            <source src="goa_audio.mp3" type="audio/mpeg">
+            <source src="goa_audio.ogg" type="audio/ogg">
+            Your browser does not support the audio tag.
+        </audio>
+    </div>
+</body>
+</html>

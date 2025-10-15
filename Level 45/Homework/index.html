@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Box examples</title>
+	<style>
+		body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.4; }
+		.example { background:#f8f8f8; margin-bottom:18px; padding:8px; }
+		.label { font-weight:600; margin-bottom:6px; display:block; }
+
+		.box1 { width:200px; height:200px; padding:30px; background:#fff; border:1px solid #ccc; }
+
+		.box2a { background:#fff; padding:8px; margin:50px; border:1px solid #bbb; }
+		.box2b { background:#fff; padding:8px; margin:10px; border:1px solid #bbb; }
+
+		.box3 { width:200px; height:100px; border:5px solid red; background:#fff; }
+
+		.box4 { padding:50px; border:2px solid #333; margin:20px; background:#fff; }
+
+		.box5 { padding:30px; margin:50px; border:5px solid #666; background:#fff; }
+
+		.box6 { padding:15px; margin:10px; border:2px solid #007acc; background:#fff; }
+
+		.box7a { padding:5px; margin:5px; border:1px solid #111; background:#fff; display:inline-block; }
+		.box7b { padding:15px; margin:15px; border:3px dashed #b30059; background:#fff; display:inline-block; }
+		.box7c { padding:25px; margin:25px; border:4px double #2a7f62; background:#fff; display:inline-block; }
+
+		.box8 { width:250px; height:150px;
+			border-top:6px solid #333; border-right:6px dashed #c33; border-bottom:6px double #3a3ad9; border-left:6px groove #2a9; background:#fff; box-sizing:border-box; }
+
+		.box9 img { display:block; padding:20px; margin:10px; border:3px solid #444; background:#fff; }
+
+		.box10 { padding:40px; margin:30px; border:4px solid #880; background:#fff; }
+	</style>
+</head>
+<body>
+
+	<!-- 1 -->
+	<div class="example">
+		<span class="label">1) 30px padding, 200×200</span>
+		<div class="box1">Box 1</div>
+	</div>
+
+	<!-- 2 -->
+	<div class="example">
+		<span class="label">2) Two divs with different margins</span>
+		<div class="box2a">Box 2A (margin:50px)</div>
+		<div class="box2b">Box 2B (margin:10px)</div>
+	</div>
+
+	<!-- 3 -->
+	<div class="example">
+		<span class="label">3) 200×100 with 5px red border</span>
+		<div class="box3"></div>
+	</div>
+
+	<!-- 4 -->
+	<div class="example">
+		<span class="label">4) Text with 50px padding, 2px border, 20px margin</span>
+		<div class="box4">This is some text inside box 4.</div>
+	</div>
+
+	<!-- 5 -->
+	<div class="example">
+		<span class="label">5) 30px padding, 50px margin, 5px border</span>
+		<div class="box5">Box 5</div>
+	</div>
+
+	<!-- 6 -->
+	<div class="example">
+		<span class="label">6) 15px padding, 10px margin, 2px border</span>
+		<div class="box6">Box 6</div>
+	</div>
+
+	<!-- 7 -->
+	<div class="example">
+		<span class="label">7) Three divs with different padding/margin/border</span>
+		<div class="box7a">A</div>
+		<div class="box7b">B</div>
+		<div class="box7c">C</div>
+	</div>
+
+	<!-- 8 -->
+	<div class="example">
+		<span class="label">8) 250×150 with different style borders on each side</span>
+		<div class="box8"></div>
+	</div>
+
+	<!-- 9 -->
+	<div class="example">
+		<span class="label">9) Image inside div with 20px padding, 10px margin, 3px border</span>
+		<div class="box9">
+			<img src="https://via.placeholder.com/200x100" alt="placeholder">
+		</div>
+	</div>
+
+	<!-- 10 -->
+	<div class="example">
+		<span class="label">10) Text with 40px padding, 30px margin, 4px border</span>
+		<div class="box10">Box 10 — content goes here.</div>
+	</div>
+
+</body>
+</html>

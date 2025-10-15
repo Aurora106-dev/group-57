@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Course Card</title>
+<style>
+  :root{
+    --yellow:#f7d449;
+    --muted:#7b7b7b;
+    --text:#111;
+  }
+  body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:#f3f3f3; display:flex;align-items:center;justify-content:center;height:100vh;margin:0;padding:20px}
+ 
+  .frame{
+    background:var(--yellow);
+    padding:14px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    width:320px;
+  }
+ 
+  .card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  }
+  .art{
+    height:120px;
+    background:
+      linear-gradient(120deg, rgba(0,0,0,0.06), rgba(255,255,255,0.02)),
+      url('https://images.unsplash.com/photo-1542831371-d531d36971e6?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=') center/cover no-repeat;
+    border-bottom-left-radius:6px;
+    border-bottom-right-radius:6px;
+    position:relative;
+  }
+
+ 
+  .tag{
+    position:absolute;
+    left:12px;
+    bottom:-14px;
+    background:#fff;
+    color:#444;
+    padding:6px 10px;
+    border-radius:12px;
+    font-size:12px;
+    font-weight:600;
+    box-shadow:0 4px 8px rgba(0,0,0,0.06);
+  }
+
+  .content{
+    padding:22px 18px 18px;
+  }
+  .meta{
+    color:var(--muted);
+    font-size:12px;
+    margin-bottom:8px;
+  }
+  .title{
+    color:var(--text);
+    font-size:18px;
+    font-weight:800;
+    margin:6px 0 10px;
+    line-height:1.08;
+  }
+  .desc{
+    color:#666;
+    font-size:13px;
+    margin-bottom:14px;
+    line-height:1.35;
+  }
+  .author{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding-top:6px;
+  }
+  .avatar{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0 2px 6px rgba(0,0,0,0.12);
+  }
+  .author .name{font-weight:700;font-size:13px;color:#222}
+  .author .role{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+  <div class="frame">
+    <div class="card">
+      <div class="art" role="img" aria-label="course artwork">
+        <div class="tag">Learning</div>
+      </div>
+      <div class="content">
+        <div class="meta">Published 21 Dec 2023</div>
+        <div class="title">HTML &amp; CSS foundations</div>
+        <div class="desc">These languages are the backbone of every website, defining structure, content, and presentation.</div>
+
+        <div class="author">
+          <img class="avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Greg Hooper">
+          <div>
+            <div class="name">Greg Hooper</div>
+            <div class="role">Instructor</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

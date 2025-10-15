@@ -1,0 +1,38 @@
+/* external - inline - internal */
+
+p{
+    color: blue;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: lightgray;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin: 20px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h1{
+    color: red;
+    font-size: 30px;
+    font-family: 'Times New Roman', serif;
+    text-align: center;
+    background-color: lightyellow;
+    padding: 15px;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    margin: 0;
+    box-shadow: inset;
+}
+
+h2{
+    color: green;
+    font-size: 25px;
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    background-color: lightgreen;
+    padding: 12px;
+    border: 2px solid darkgreen;
+    border-radius: 8px;
+}
